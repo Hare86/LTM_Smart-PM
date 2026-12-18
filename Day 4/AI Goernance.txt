@@ -1,0 +1,778 @@
+Whether this is fully compliant, whether all the information has been redacted, whether all the personal information has been removed, but it will always give you a confidence factor that I'm 99% sure it is removed or not.
+
+And in case of the bpmn, every path was enabled in advance, kind of predetermined.
+
+In the case of AI, the path a process will follow can be hugely variable depending on information that is retrieved during the runtime.
+
+So because of all these issues, it is very hard for the decision makers, especially the governance people, to be able to decide yes or no about a particular implementation.
+
+So the probability probabilistic nature of the AI is actually its power.
+
+It's not deficiency, it just had.
+
+The governance framework hasn't really caught up to where the AI has come.
+
+Now, as you may have noticed, I'm sure you all are using your cloud chatbot or you're using Chat GPT for answering questions and things like that.
+
+You may have noticed that you have become complacent and we all have become complacent and we are using chat GPT or cloud code and cloud like things for doing very mundane tasks.
+
+Hey Chat GPT, can you please remind me what is the difference between this and that?
+
+The kind of things that you don't need a billion dollar model to give you an answer on.
+
+But we have become used to that and this kind of problem has happened at enterprises as well.
+
+When the enterprises have opened the gates of of AI usage, suddenly the token cost is skyrocketed and the reason for that is we are using LLMs for activities which probably should not be used for.
+
+So I call it do not send a Ferrari to do the milk run.
+
+So if you, if you go to buy a milk, go walk over to the store and get the milk or so don't use a Ferrari there.
+
+Now.
+
+So how do we decide that how to use AI and where to use AI?
+
+So for far too long people have been asking the wrong question.
+
+Where can I add AI?
+
+As if adding of an AI in a business process is some kind of achievement.
+
+We need to change all that.
+
+We need to ask the right question.
+
+The right question would be which cases can move to the Express Link today and which cases we cannot move to the Express Link.
+
+When I talk about expressway, express lane, I'm talking about the lane which is completely modern.
+
+All AI infrastructure and AI can do this sort of things.
+
+But you cannot migrate your current business process straight away into the express lane.
+
+Right now you have to decide whether this particular step can be moved to A AI express lane or not.
+
+And those sort of decision will really be dependent on the kind of business you are in, the kind of risk there is in your current state of affairs, or whether you need to build confidence in AI before you can let AI run the show completely.
+
+So that should be the right way to decide how to incorporate AI into your business processes.
+
+Now this is a very high level diagram to just give you a view of what I mean by expressway on a scenic route, the swim lane that you see on the top.
+
+Consider this like your traditional business processes, where you have got your various existing applications interacting with each other.
+
+Your existing business processes, where a task is assigned to a human being having does some activity and then it goes to the next step where another human being does a review, there may be some automation in between and like that.
+
+So I would call that like a scenic route.
+
+Those, those who have driven around, wherever you are, you can see that there are scenic routes where you can go at your own pace, you know, enjoy the scenery and things like that that had served the business really well.
+
+Those processes were created with years and decades of, of hard work to get them right, especially in a regulated industry.
+
+And their lives are involved.
+
+Those process work may be slow, but they do well.
+
+On the flip side, the lane that you see on the bottom, I would call it as express lane, which is like your modern world of AI where you can put points of LLMs together.
+
+You can, in theory at least, do all of the work using AI that is currently done through your traditional methods or traditional processes.
+
+Now, scenic route and expressway route can kind of run in parallel.
+
+And then what you should think about is how you can link those routes together, right?
+
+So you can always have a process start with your existing processes and then depending on your condition and your confidence and your implementation, you can farm off or you can do an on ramp into the express plan for a particular task and then come back to the scenic route after the activity has been done.
+
+So this is a typical view of how you should visualize your business.
+
+As your confidence grows, as your technology advances, and as your model become more mature, you could then move more and more activities and tasks over to the express link.
+
+So that is how, in my view, you should visualize your journey.
+
+Don't go big bang, just go incrementally, but always have a safe way to be able to implement your AI native workflows.
+
+Now, how you can go about with on ramp and off ramp.
+
+So one of the critical criteria for getting an on ramp and off ramp into your express Lane could be what is called as a confidence factor.
+
+For example, in any AI activity or any LLM driven task, there is a concept of confidence factor.
+
+For example, if you are using artificial intelligence to identify, let's say a tax file number or some sort of a thing on a given document and using AI and AI can say, yep, I have identified there are four places where the tax file number was identified.
+
+I've adapted it, but I was not able to read the document clearly.
+
+So I have got 90, 99% surety that that was redacted.
+
+Or you can say that, no, I only have 80% surety.
+
+So your LLM can produce those kind of confidence factor.
+
+And depending on your risk appetite, you can say that okay, if it is 90% is good enough for me, I don't need to throw it into a human being.
+
+Let, let AI do rest of the task.
+
+So you can use those sort of confidence factor to decide whether you need to go back to your scenic route after the activity or whether you need to keep it to the express lane in that particular activity.
+
+And you may think how would you decide which confidence factor is right for you?
+
+So that completely depends on your business, that completely depends on your governance team.
+
+I can only give you an example.
+
+For example, if you are working in a finance industry and if the cost of taking the wrong decision is just about maybe giving a loan of $10,000 to someone who cannot pay back, then that is your risk appetite.
+
+But if you are working in a clinical setting, if you're working in a hospital setting and misdiagnosing a particular X ray using AI could mean life or death situation, then maybe your confidence factor should be really, really high.
+
+Unless the AI is 99 or maybe 100% sure, you should always have a human review after that and things like that.
+
+So it really depends on your particular industry.
+
+You just need to present the information to your governance team and a business team in a way where they can understand what they are taking this decision on.
+
+Now then, how you would go about implementing your artificial intelligence native workflows.
+
+You should think of it in four horizon.
+
+The horizon number one should really be a proof point.
+
+You should be able to demonstrate very confidently by using one narrow use case and one narrow subtask of a use case, that this is how AI is going to function.
+
+And once that particular, particular kind of segue has been proven in production and you keep collecting the data, and then that data becomes your data point for governance teams to figure out that, okay, we have done this experiment, we have done this Pilot.
+
+The results are really good.
+
+You know, you could even run those steps in parallel.
+
+One human, one AI.
+
+And as you gain confidence, you show those confidence to your governance team and the business team.
+
+Then you go on to the next horizon which is like low hanging fruit where you can identify multiple such tasks and you can always put the hymn review as an exception rather than a mandatory activity.
+
+And once you've gone past that, then you can do some game changes, you can identify some processes which are completely straight through artificial intelligence on and that will reduce the pressure on your rest of the business because they are only doing the use cases that are really complex and that will not only increase your competitive advantage but also improve the speed of your operations.
+
+And then the complete nirvana state will be where all of your use cases or all of your workflows and processes are completely artificially intelligence driven.
+
+They are self improving.
+
+The models are learning themselves as the data is fed back into the models as your processes are generating and your human beings are simply monitoring the end to end processes rather than doing exceptions.
+
+So that is it for horizon view of how you should go about with your AI adoption.
+
+Now how fast you can go, how slow you can go completely depends on your industry.
+
+And we have seen that in the market, the startups or the SaaS companies or the Microsoft world and things like that, they have gone really far into the horizon, three year horizon for already, right?
+
+But if you are doing in a hospital setting where it is a life or death situation, you cannot possibly go with horizon for shade away.
+
+You need to really go an evaluative risk profile because AI is always going to be probabilistic in nature.
+
+And if you cannot afford to be probabilistic on some of the key decisions, then you choose that way.
+
+If you're in a banking setting, you can probably afford to go straight to processing and maybe a little bit of a probability nature on on some of your home loans.
+
+If your loan to loan to market ratio is maybe 80% then you can say yeah, I'll go with it and let the AI make the decision.
+
+But if you're loan is about very complex entity or some institutional business and you might choose to have a human review and may never go to horizon for.
+
+So that completely depends on your industry.
+
+Now we talked about a lot of theory and let's look at a real example in practice.
+
+So I picked an example in a banking setting because I'm pretty sure all of us in the call are aware of this.
+
+We all have applied for home loan or a mortgage at Some point in our life, most likely we're all paying mortgages to the bank.
+
+And we have seen it firsthand that when we go about and knock the doors of our mortgage broker or our bank and we give them thousands of documents every time we apply for an application, they usually take a lot of time to get back.
+
+They take on an average is about probably three to four days if it's a good bank.
+
+It would even take 15 days if it is, if it is a business banking loan.
+
+Why do they take a lot of time?
+
+Because they have to go through a lot of documents and try to make sense of your affordability, your credit history, whether whether you have got other loans and whether the documents are complete and then lot of regulations they have to go through, countries and whatnot, government bodies and things like that.
+
+And all of these processes require lots and lots of human analysis.
+
+And none of these steps are black and white.
+
+And because of all these, the mortgage application process, often called as mortgage origination process, used to take a lot of time.
+
+Now artificial intelligence has come to the rescue because a lot of the tasks that are involved in the mortgage origination are actually very probabilistic in nature and are quite a reasoning based task which, which is exactly the thing which is in the forte of artificial intelligence.
+
+Having said that, the existing processes, slow as they can be, but they do work, they satisfy the government regulation, they keep the economy going.
+
+So how do we then go about implementing a mortgage origination process, for example?
+
+So let's walk through what the four horizon could look like.
+
+Actually before I go there, you can see that the typical task involved in any mortgage origination is first of all assessment of the credit, whether you, you can afford the loan, your identity verification, whether you are who you say you are, things like that.
+
+Because there are a lot of corruption that could happen in dealings with home loans and land related things.
+
+Then there could be affordability analysis, whether you can really afford that loan given your other circumstances and things like that.
+
+And then the valuation of the property, which could be done by an external party and how reliable that external party data is and things like that.
+
+And then a massive amount of data collect, document collection, checking of various compliance.
+
+Government can keep changing the compliance every now and then.
+
+You always need to keep up to date with them.
+
+And then the settlement coordination.
+
+As you know that settlement is often a very multi party exercise where large amount of money is exchanged between various banks, between your lawyer, conveyancers and government bodies and things like that.
+
+So all these are very heavy duty activities.
+
+Now we Know that what a typical flow of mortgage origination look like your horizon one a baby step if you will.
+
+Could be maybe just automate the credit bureau data integration.
+
+So what is credit bureau is when you apply for any home loan, there is a credit agency which is often external in nature.
+
+Banks usually ask them that hey, there is a passport number or identity number of this person.
+
+Can you please give me a credit history for this person?
+
+And what comes out of that is not like yes or no.
+
+It is almost like a two page report.
+
+And then somebody has to go through that report and make sense out of it that okay, should I give a loan?
+
+Is it good or bad?
+
+There is no yes or no answer.
+
+So maybe that kind of task we can give to AI where AI can read the credit history, the document and it can give some reasoning that hey, I think this gentleman is okay, they've got a good credit issue.
+
+And it can give a confidence score.
+
+And we can then decide that okay, if the credit history confidence score is 90 plus for example or 94% I pretty or something like that.
+
+We will not give this task to a human being to review, but we will immediately go to the next step.
+
+And if the confidence of the credit history as detected by your artificial intelligence known is less than that and we would give it to a human in the loop activity.
+
+And then as you go to your confidence, you can change the threshold and your governance team can approve increase in the threshold.
+
+Then you go to Horizon 2.
+
+In Horizon 2 you can pick other activities like document completeness.
+
+Your affordability pre screening can be fully automated using AI and not be given to any human being to decide.
+
+Having said that, for example, identity verification step which is also can be done by AI.
+
+It can check your passport id.
+
+You can check your driving license and try to match with the database of the government and so on and so forth.
+
+But you may want to keep the confidence rating really high there because it can be extraordinary identity related things.
+
+So you can keep the conflict really high.
+
+What that means is if for majority of the cases, if the AI is not able to read the document clearly, it would fall off to some.
+
+And then Horizon three.
+
+So this particular diagram shows you a reading which would bank or a mature organization showing here the two swim lanes.
+
+The top swim lane is the express swim lane where all of these tasks that we were talking about, the first train application by a requester, credit bureau, property data analysis and lot of other tasks have been fully automated using AI.
+
+You can see the tagline there.
+
+Some of the AI tasks are MCP task which is retrieving information from outside body.
+
+Some of the tasks are RAT task which is nothing but a name for where AI utilizes an external database to kind of reason using the up to date data rather than just its training data and a bunch of other tasks.
+
+So this is a pictorial view of a mature organization.
+
+But you can see here that after the risk assessment ask there is a bit of a decision making here.
+
+So there is still some governance task there where if the AI says hey this the risk of this person is high so it will still fall back to the human underwriter to check.
+
+And you may still at this step want to keep a high LVR application.
+
+So if there are some negative risk coming out of the credit checks and if there is an investment property, you may want to keep those sort of things.
+
+Still some human be to review before handing over to the rest of the approval.
+
+So that would be a horizon three in this example and horizon four really could be where there is no human being involved and everything is automated and all the AI is doing is logged everywhere.
+
+And there is a concept of memory persistence in artificial intelligence model where you can keep your memory into a memory task and feed that memory data into the models and as you mature your processing improves, so it becomes completely nirvana state of your AI native workflows and what human being would really be doing is just monitoring the logs of your native AI workflow.
+
+It would be simply monitoring how AI is improving over time and things like that.
+
+Now let's, let's switch, switch domains, let's switch industries, let's think about healthcare industry for a bit.
+
+Now in banking, if you take a wrong decision at the most you will have some financial impact to the economy, to the bank, to the customer and whatnot.
+
+But if you are in a healthcare setting, wrong decisions might result in somebody's death.
+
+That's a big decision to deal with.
+
+A wrong decision might result in misdiagnosing something or misdiagnosing someone and then giving them the wrong medicine.
+
+These are really, really big decisions to be made and therefore the governance team at finance or a bank might be completely different in their risk appetite compared to a healthcare setting.
+
+Now having said that, AI can still be useful in a healthcare setting.
+
+A lot of you would have gone to your doctor or your GP and you would have noticed that half of the time, rather than talking to you, they spend a lot of time in typing into the computer, right?
+
+And the reason they have to do that because by regulations they are required to document everything.
+
+They are required to look at Your history and so on and so forth in a very unambiguous setting.
+
+Those are the tasks where these sort of tasks can be given to an AI and that will give the time back to your doctor to talk to you rather than talk to the computer.
+
+So those are the tasks where AI can be really helpful to give the time back to your doctor and that will improve the doctor to patient relationship.
+
+This particular thing is called auto scribing and imaging assistance.
+
+Those of you who have ever gone to a radiology, when you see the X ray, you can see the doctor or a radiologist looking at black and white type screen or mri and they are somehow able to do some pattern matching and say, yeah, that's the patch we don't like.
+
+I know those sort of things are based on what you would call it, pattern matching.
+
+And AI is reasonably good in pattern matching.
+
+So those are the tasks that can really be given to AI and imagine the speed it will create that if you go to a radiology, rather than waiting for someone to review it, it could really give a result back reasonably quickly.
+
+Now you can have an argument that, hey, somebody should review it.
+
+I can't do mistake.
+
+Of course, all that can happen depending on the, depending on the confidence factor.
+
+We can always use AI assisted in your imaging treatment summarization.
+
+You know, once the doctor has given a plethora of treatments, sometimes when we go to a next phase of the treatment, somebody wants to know, hey, what exactly is your treatment in one line or in one paragraph?
+
+So all those sort of things can be done by artificial intelligence, right?
+
+And a lot of us has gone to, gone to hospitals and a lot of us have got insurance gone to the gp.
+
+And sometimes insurance have got this concept of pre authorizations.
+
+And sometimes the pre authorization itself can take a lot of time because they have to go through a lot of their rules, eligibility criteria and so on and so forth.
+
+And we end up saying, you know what, don't worry about pre authorization, I will first get the treatment done.
+
+And then we talk about reimbursement and that that's a very bad experience because then you have to run after them and stuff like that.
+
+So a pre authorization process in the insurance or healthcare insurance or medical insurance can really be improved by putting some artificial intelligence steps.
+
+On.
+
+The guideline.
+
+As you see, is a typical workflow of pre authorization in a clinical setting by your medical insurance.
+
+So what they typically do is they get your clinical clinical plan and then they run it past the clinical guidelines that, okay, this is good, this is bad, this is covered in your policy.
+
+This is not covered in your policy.
+
+Your eligibility is checked whether this particular treatment is eligible for for a pre authorization or not.
+
+And then it may check your medical necessity.
+
+Like is it just a treatment which is really mandatory as is stipulated in your medical insurance, or is it something that you are wanting to do at your own will and things like that.
+
+So depending on the collection of confidence on all of these things, the artificial intelligence can then decide, well, this all looks good, let's do a pre authorization.
+
+And there you go.
+
+Without any human intervention, you automatically get your pre approval on your medical insurance.
+
+Or it may decide, no, I have got a little bit of less confidence.
+
+I want to hand it over to some clinical reviewer, right?
+
+But clinical reviewer can take forever because human beings essentially have got a bottleneck because one human being can be reviewing tens of things.
+
+So you can always have a escape task here that if.
+
+If the timeout of the clinical reviewer is more than two hours, it could go back to automatic approval and deal with the other things later on.
+
+And if the confidence is really, really low, it can fall back to a completely manual process.
+
+As we said in the medical settings, that can be a perfectly okay thing to do.
+
+So that is a typical example of how it could work in a clinical setting.
+
+And there is some stats that you will see on the top of your screen.
+
+This is on the basis of the United States data where an average of 3 to 10 days and $11 of admin time per request is lost in a pre authorization.
+
+And that is a lot of money.
+
+That is a significant amount of time.
+
+Imagine what can be improved if health care can be given promptly just by using AI in the.
+
+In the steps where humans are becoming bottling.
+
+Now just to put it all together, what we have learned so far, we have learned that in the traditional sense that used to be just a sequence of automated tasks, human task and bunch of decisions.
+
+In the artificial intelligence era we have got new concepts like human in the loop task, popularly known as hrtl, which is pretty much reviewing activity done by artificial intelligence by a human being.
+
+It could be all the activities or it could be only exception so that AI can go faster and only a handful of samples can go to the human route to check confidence gate.
+
+It is a decision making step where there are fork in the road and the process could go this way or process could go that way.
+
+Not on the basis of yes or no, but on the basis of confidence factor.
+
+And those confidence factor can be adjusted that today you can choose 90, tomorrow you can.
+
+We can be more confident and route even the 80% confidence factor to to automated route.
+
+We've learned about test apes that if you have put something in the human in the loop, you can always have a timeout.
+
+That if this timeout happens then you might want to go back to something which, which you know works because you can't wait forever if your AI has kind of got stuck.
+
+Agentic task Agent task is your core of your artificial intelligence.
+
+Where you have got your LLM, whether it's a cloud LLM or your local LLM or your self built models which can be improved.
+
+That particular task is an agent task.
+
+Now we also learned about rat task because the problem with the agent task is that it only performs on the basis of other data it was trained on.
+
+So it can become stale very quickly.
+
+So rag task is pretty much where you can keep up to date data outside of your model and you can instruct the model to use that data in addition to its training data.
+
+So that is sometimes a perfect balance of using AI when you can't afford to have your stale data.
+
+Typical example could be your, your reserve bank rates for example, right?
+
+So if the training data was six months old, that is the bank rates have increased.
+
+You can't afford to rely on what the model knows.
+
+You can always instruct the model to use a rack task to get the latest rates and take decisions accordingly.
+
+And then the model version gate, this is, we haven't shown this in the, in the diagram, but model version gate is a concept where you can have an older model and you have been training a new model.
+
+And if you want to test out the new model, you can use some of the use cases to route to the newer model just to test it out while the majority of the cases are still hitting the old model.
+
+And that way as you increase confidence on the new model, for example Claude Fable or Claude Sonnet, right.
+
+You yourself decide that I'm going to use Claude Fable for this task because it is expensive, but I want to use it.
+
+And you may continue to use older model for something which is not that expensive.
+
+You don't want to use spend too much money on that.
+
+Similarly, you can also do that in a fully automated way.
+
+The decision of a particular model.
+
+Now what we have seen so far, that AI end to end process is still a reasonably techie type task and may be very difficult for the decision makers and government bodies to approve.
+
+But if you are somehow, as we have seen if you put something on a visual with specific well defined boxes and it becomes very Easy for governance body to really visualize what they are taking decisions on.
+
+And this is exactly what the APMN that I was talking about, the open source extension of apmn, which is, which is what it does that it could take your existing BPM and flow, it could convert it into a potential AI centric flow and it can even create your automated depending on which language you want to use for your artificial intelligence, it could convert it into that and then automatically create your runtime.
+
+With a popular, popular platforms like Lang Graph, which is very popular in a Python based agentic automation, it could convert it into Orchis.
+
+But more importantly it could also reverse compile it.
+
+Like the example, the clinical example that I showed you was a reverse compiled example from open source langgraph code.
+
+So it generated the diagram from the Lang graph Python code.
+
+So imagine if you give your Python code to a governance body they couldn't understand, but if you keep that diagram that I was showing to you, then yeah, that's exactly the steps we have.
+
+And I'm happy for this step to be automated, I'm happy this step to be human in loop, but I'm not happy for this step to be, to be based on artificial intelligence.
+
+So that's how you can bridge the two abstraction layers together and confidently let the enterprise move towards his AI journey.
+
+Now the question that your risk committee or governance committee might ask is where exactly does the AI make a decision?
+
+And you can clearly show them, well, this is the task which is gathering the data, this is a task which is doing this.
+
+And then you say, well, this is a point at which the AI take the decision.
+
+They said, okay, I won't focus on that.
+
+Your risk person might say that.
+
+And then what happens if the confidence is insufficient?
+
+You can say that the confidence is insufficient.
+
+It will fall back to your traditional process.
+
+Whenever the human oversight is required, you can clearly show in your diagram this is where the human oversight is required and who is accountable if things go wrong.
+
+This is a difficult one.
+
+And you can always say that if and design your workflow such that it is fully version controlled and as in when in AI terms it is called as explainability.
+
+So make sure that whatever you design, everything is audited, everything is logged.
+
+So that you can always go back to why AI took the decision, how it took.
+
+This is an example of what your risk meeting could look like.
+
+For example, you have, you're in horizon true and it is saying that, hey, your tech team is giving a proposal that we want to increase the confidence factor 292 and then the risk person might ask, okay, what is the impact of doing that?
+
+And they may be presented with some sort of a stats from the, from the data that you already have because you may have been running the show for quite a long amount of time and you can say that, well, only the 4% of things that we have seen so far fall into this confidence factor.
+
+But having said that, we have seen instances where AI took a wrong decision and our human in the loop caught it and fixed it.
+
+And then the monetary value of those decisions was significantly high.
+
+So then the risk committee might decide, you know what, we are not ready for that kind of mistakes.
+
+So we will keep the confidence threshold at 90 for now until the model improves and you get more data and you will then improve it.
+
+Now the key takeaway, your AI adoption is a pattern, it is not a big bang.
+
+You can always tailor it according to your individual circumstances.
+
+For an enterprise, your AI thresholds like the temperature, confidence loading and things like that, they are your governance threshold.
+
+They might be conflict from a technology perspective, but that is exactly what your governance body needs to approve consequences.
+
+Set the pace.
+
+Hospital setting, go slow because of your confidence could be really, really bad.
+
+If it is an AI startup, of course go for your life.
+
+Because what could be the worst case of AI getting things wrong?
+
+So you decide according to your industry, decide according to your risk 1 source 2 altitude.
+
+The the your decision making body should see exactly what your technical teams are saying.
+
+So there should be definitely a common view of things when it comes to your AI implementation.
+
+The Python code that is that is running the artificial intelligence should exactly show the visual that is being presented to your governance committee.
+
+They should be completely in sync.
+
+Now my parting comment will be your scenic route, which is your well tested route.
+
+It will always be there and your accessibility is ready when you are.
+
+And I think with that slide I would end my presentation.
+
+I'm hoping that it wasn't rushed and I'm hoping that you have enjoyed the conversation so far and I'm really happy to take the questions if there are any.
+
+Thank you so much Dinesh for that insightful session and everyone.
+
+Now the Q and A session has officially started so if you have any questions, please make sure you're dropping them in the comment box as this will be your chance to connect with Vinay directly.
+
+And meanwhile I'm also sharing Dinesh LinkedIn in the chat box.
+
+So even if you have any questions in the future, you can feel free to reach out to him directly on the LinkedIn.
+
+Dinesh let's wait on some questions.
+
+Yeah, I can see nothing on the chat.
+
+Okay.
+
+See something?
+
+No, nothing yet.
+
+Usually when you get no questions, it could mean two things.
+
+Either the session was so good that absolutely everything was explained, or the session was so bad that people didn't understand the thing and they can't bother to ask questions.
+
+I would highly encourage, if you have a question, please to ask.
+
+The first question that we have here from the live.
+
+It says what task are best suited for AI automation?
+
+Okay, so the question is what tasks are best suited for AI automation?
+
+So AI is a probabilistic activity.
+
+So when I say probabilistic activity, or I should rather say it's a reasoning activity.
+
+So reasoning tasks are best suited for your AI activity.
+
+An example of that would be if you look at your current steps and if a human being is doing that activity and you would see that the reason human being does that activity is because there is a little bit of thought process required.
+
+Right?
+
+And those kind of tasks are called as reasoning tasks or a probability task.
+
+Those are exactly the tasks that are suitable for AI.
+
+There could be other tasks.
+
+For example, when you, when you apply for, for a credit card, there are so many tasks that happens in the background.
+
+For example, it will, it will check your account, let's say, might check your account.
+
+So to check an account, it's a pure API call to your account.
+
+And you don't need AI to do that, because if you give AI to do that, if you do that, but it will do that and it will give you a token cost.
+
+So if something is very black and white, you don't need to use AI for that.
+
+You can, AI can call that task, but that task itself is not there.
+
+You will use AI for is.
+
+Let us say there is a bunch of documents that have been given by the credit report.
+
+There has been a bunch of documents given by the government body in their website that these are the rules and regulations.
+
+And then to marry them up, you need to read the regulations, you need to see whether your document satisfies that regulation.
+
+That is a very subjective task.
+
+Right.
+
+Those are the kind of thing where AI is really good at.
+
+It can read through a lot of unstructured information and try to make sense out of it.
+
+Those are the tasks that are suitable for artificial intelligence.
+
+Right.
+
+I hope that answered the question.
+
+Thank you so much, Dinesh.
+
+And the other question that we have here is what skills will employees need in an AI native workplace?
+
+In the beginning,.
+
+What skills will employees need for AI native workflow?
+
+In the Beginning, Is that the question?
+
+Yes.
+
+Like what skills will employees need in the AI native workplace?
+
+In the big beginning, yeah.
+
+So in the AI native workplace, in the beginning, what skills will need depends on two things.
+
+What AI is going to do?
+
+Is it going to divide any organization into two parts?
+
+One is either you are building AI or you are consuming AI, but there will be very little things that will be not AI.
+
+So when I say building AI, that could either mean you are an advanced company that has got their own models.
+
+So all your data scientists, your people who are writing integrations between your existing systems into AI systems.
+
+So those are the kind of tasks and the skill set you will need is a typical data science skills.
+
+Python is extremely popular and a general thought process where you can learn new things pretty quickly.
+
+And these days using AI, it is very easy to learn new things.
+
+So that is one set of skill which is kind of technical skills, and then the other kind of skills will be on kind of the business side where you need to be more analytical in nature.
+
+You need to understand your business.
+
+That will be the bigger, biggest skill.
+
+For example, if you are working in a hospital and you exactly know how the hospital functions and things like that.
+
+So AI doesn't know that.
+
+Oreo wouldn't know that.
+
+That is your subject matter expertise.
+
+So having an end to end understanding of the business and being able to translate that into how an AI would do those sort of activities, that is another skill that people very valuable because that is something that AI need to continuously learn from your knowledge.
+
+And then as in when you improve your subject matter expertise and you automate a lot of other things and you learn new things and improve further expertise and let AI do the actual execution, those are the kind of skills that will be extremely helpful in a native organization.
+
+I hope that answered the question.
+
+Thank you so much, Dinesh.
+
+So I guess this were the questions that we were having for today, but we would be delighted to have you sometime here in future as well.
+
+And everyone, please make sure that you are following Dinesh on LinkedIn.
+
+So, so that you can always keep up with his learning journey and his overall journey.
+
+And yes, Dinesh, before we call this session off, would you like to make any final statement for all of us?
+
+Yeah.
+
+First of all, thank you.
+
+Thank you for, for this opportunity for me to share this information with you.
+
+And AI, as you know, is a very, very dynamic area.
+
+So I've been here twice now, and every time I come, AI has moved to a completely different level.
+
+And I think what I feel very proud with GSTC is that GSTC is thriving.
+
+To get people together, to go through this journey together.
+
+It can be completely unsettling because the way we used to do things in the past was very different from where we do things now.
+
+And here she is doing a great work in kind of spreading the knowledge of artificial intelligence as the whole industry evolves like this session.
+
+And kudos to all of the participants as well.
+
+I know you're from various places across the world and you are spending time and energy to learn new things and that is exactly the kind of skills that are going to be the skills of the future.
+
+So well done all of you and keep learning and keep up the good work.
+
+Thank you so much, Dinesh.
+
+We would be delighted to have you here in future as well.
+
+And everyone, please allow me a minute as I share my screen.
+
+It.
+
+So that was our GSBC Spotlight of the Week.
+
+And yes, if you would like to be represented as GSBC Spotlight of the Week for the next week, you can leave review for one of these sessions and if you're selected then it will be displayed as a GHBC Spotlight of the Week.
+
+And thank you so much everyone who joined today's session and we will be seeing you all in tomorrow's session.
+
+Thank you so much once again, Dinesh and everyone who joined and have a good day.
+
+Good night everybody.
+
+Sam.
+
+It.
+
+Sa.
+
+It.
+
+Sa.
+
+There.
+
+Sam.
+
+Ram.
+
+Sam.
+
+Single.
+
+It's.
+
+Sa.
+
+Polar, benji, paula.
+

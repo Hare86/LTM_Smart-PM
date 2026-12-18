@@ -1,0 +1,754 @@
+Now I wanted to understand.
+
+I wanted to actually understand where what background you all are joining.
+
+So one of the highlights of this GSDC session is incredible mix of professionals we bring together.
+
+Our audience includes leaders, managers, engineers, consultants, entrepreneurs and prospective to all the conversation.
+
+To help everyone get to know who's in the room today, could you please drop your location in the chat box so that we understand your area of experience expertise.
+
+So please drop your designation in the chat box.
+
+Let me, let me see messages in the chat box itself.
+
+All right, so as per our data that we have delivery and program leaders, founders, engineers and data leaders.
+
+So let us know what all professionals, what all backgrounds.
+
+You have senior test engineer, direct director, expert.
+
+Okay.
+
+Project manager Sunil is a technical director.
+
+All right, that's.
+
+That's great to see.
+
+Okay.
+
+Principal architect Shiva Priya is a solution.
+
+That's.
+
+That's great.
+
+Amazing guys.
+
+Thank you very much for all your response.
+
+Thank you everyone.
+
+It's great to see such a diverse group of professionals joining us today.
+
+Now regardless of your designation, I would like to understand something more even important.
+
+Not what you do but how you're currently working with AI.
+
+So let me just quickly get a poll for you.
+
+Just allow me a minute.
+
+So here I'm launching my post poll.
+
+It is on the screen right now.
+
+So let me know when you work with AI today.
+
+How would you describe your current approach?
+
+Is it AI is my tool, AI helps me think or AI is my thought partner or AI is built into my workflows?
+
+Please cast your vote.
+
+Let us understand what is your approach towards AI.
+
+Okay, so the higher percentage is it is what we have got.
+
+It is still okay.
+
+Okay.
+
+30% For AI is my thought partner.
+
+That's, that's great.
+
+All right.
+
+Okay.
+
+The highest score that we have got for AI is my thought partner, isn't it?
+
+So I'm ending the poll so you all can check the result as well.
+
+All right.
+
+So thank you everyone for participating.
+
+Looking at the result, it's clear that most of us are still using AI as a tool to help us complete tasks.
+
+Whether you are using it occasionally for brainstorming or part of your daily workforce.
+
+So common theme is that AI is often supporting our work rather than transforming how we think.
+
+And that's completely normal.
+
+In fact, this is where most proficient practitioners and the organizations are today.
+
+But here's the most important question.
+
+What if AI wasn't just a tool that followed instructions?
+
+What if it's become a trusted thought partner as you, most of you have ot helping you think more clearly explore New ideas challenge assumptions and make better decisions.
+
+That isn't the shift today.
+
+So today's session is all about from using AI to thinking with AI to help us to explore this transformation.
+
+We are honored to welcome today's speaker, Bill Garcia, Vice President of Information Technology at TMEIC Corporation Americas.
+
+With extensive experience leading enterprise technology and digital transformation, Bill has helped organization harness emerging technologies to solve complex business challenges.
+
+Today he'll share practical strategy for building effective human AI tool.
+
+He'll share practical strategies for building effective human AI collaboration and shows us how AI can become a true thought partner, not just another productivity too.
+
+Please join me giving him a warm welcome to Bill Garcia.
+
+Thank you Bill for joining us today.
+
+We'll take it for your session.
+
+You can take the hand out of the MIC now.
+
+Thank you.
+
+Thank you.
+
+Pritam, do you hear me well?
+
+Yes, we can hear you.
+
+We can see your slider as well.
+
+Yeah, great.
+
+AI as a thought it is not just another tool.
+
+Many of you guys are using AI as a thought partner and that's great because that's what this presentation is about.
+
+So we'll have a great chance to share best practices, ideas, experiences and maybe validate the approach we're using today.
+
+Good day everyone and thank you.
+
+Thank you everyone for being here.
+
+I'm Leo Garcia, VP of IT at IMAI Corporation Americas.
+
+This is a joint venture of Toshiba and Mitsubishi, to be based in Tokyo, Japan with operations global.
+
+I lead IT strategy execution and support AI governance and cyber security for the organization.
+
+We'll be getting your questions on the chat and if I can, I will answer right away if it's relevant to the slides.
+
+If not, we will answer the questions in the next section, the Q and A.
+
+So let me get back to the presentation here.
+
+Okay, a little bit more about tmic.
+
+TMIC builds UPS systems for data centers, inverters for solar farms and automation, solutions for mining, oil and gas, ports and terminals, among other industries.
+
+We have doubled our revenue in the last few years and we're on track to do it again in the next couple or few.
+
+And that's the reason.
+
+The reason I mention that is because I want you to understand the pace we're moving and many of you will and are experiencing something similar, whether it's growth or challenges in your industry.
+
+But we're all leading this new age in which everything is moving way faster than before.
+
+My focus is digital automation and AI.
+
+Our organizations lead real change while it's still delivering on today's commitments.
+
+Transformation and operations compete.
+
+You need to transform your Business while running it.
+
+You need to change that airplane engine while still flying.
+
+And that's very, very challenging nowadays.
+
+It's more true than ever, that analogy.
+
+So that's what this talk is about at the individual level.
+
+Note this is not a project you finish.
+
+It is a discipline.
+
+You run every time you sit down with AI.
+
+Every time you sit down with AI, you interact with it, you partner with it.
+
+This is a question for the crew.
+
+And you can post your answers in the chat section or take a note on the side.
+
+When was the last time AI changed your mind?
+
+I just improved your document.
+
+It changed your mind.
+
+You came with an idea, you chatted with AI and it completely opened your eyes.
+
+Most of us met AI as a productivity tool.
+
+Few years back, we started telling it drag piece, Summarize that.
+
+Improve my text, give me five options.
+
+That's very useful, but faster output is not better.
+
+Thinking.
+
+I don't sit down with AI because I want machines make my decisions.
+
+I use it because I am my own.
+
+Thinking has limits.
+
+And I know that.
+
+I know what I know, and sometimes I infer what I don't know.
+
+And what I definitely know is that I cannot always see my own blind spots.
+
+AI brings knowledge and perspective beyond my immediate reach.
+
+But it doesn't know my business the way I do.
+
+It doesn't face the consequences.
+
+When I make a decision, I would be the one accountable.
+
+I have to explain the decision to my boss or to the people that were affected by so AI brings breadth and I bring direction and I bring judgment.
+
+This is an interesting point that I encountered recently.
+
+In 1995, we started hearing about the term artificial what can the machine do?
+
+So it's artificial intelligence.
+
+But there is also intelligence augmentation, another term that came around 1962.
+
+Two completely different starting points, term AI emerged from the Dharma work of 1955 and 1956, asking whether some aspects of intelligence could be described as simulated by machines.
+
+Douglas Engelberg in 1962 wrote a report, Augmenting Human Intellect.
+
+He started from a different how could computers increase the human ability to understand and solve complex problems?
+
+Both are important, both matter.
+
+But IA is the most useful training for a leader making a decision.
+
+And that's what I prepare.
+
+So AI asks, what can the machine do?
+
+And IA asked, what can I understand, create or decide better?
+
+Because the machine is part of my process.
+
+It doesn't replace me, it augments me.
+
+So there are two patterns.
+
+You treat AI mainly as an answering machine, and the pattern becomes ask, receive, find, answer, treat it as an intelligence Automation and the problem becomes you find a problem, form your own view, expand the options, challenge the conclusion, verify what matters inside and own the result looks more complex, but it is definitely worth it.
+
+Machine is not replacing your intelligence, it is extending the range over which you can apply.
+
+So it's a part, not a replacement, not.
+
+Not just a tool.
+
+So when this matters.
+
+Not every AI interaction, it's all five steps.
+
+Obviously you have a short fix, you only want to check the grammar.
+
+There are things that you use it quickly you get the answer, you're satisfied, you move on.
+
+But when there are consequences to your decisions, when you need to interact, when you need that idea to evolve, the interaction matters.
+
+And it's when you can use these five recommended steps.
+
+We use the full discipline.
+
+When the decision is material, difficult to reverse, or affects people, capital, customers, compliance, safety, security, strategy.
+
+The greater the consequence, the more discipline the decision requires.
+
+And then you follow all the steps.
+
+Take 30 seconds.
+
+Again, write down one material decision that you are currently considering and your initial recommendation.
+
+It is for you.
+
+As we move through the presentation, we'll talk about it.
+
+Write down one material decision that you are considering today and your initial recommendation or path for action.
+
+Think of anything in your job, in your present life, you won't need to share it with us, but think about it.
+
+Don't ask AI yet, just we will get back to it later.
+
+So this is the DC thing.
+
+Let's imagine one example.
+
+I have one for you.
+
+A leader.
+
+You believe that the business needs more headcount because execution is spent all the time.
+
+You're growing, you're changing, you are evolving, you're.
+
+You need more people.
+
+And that's a given for you.
+
+And in the game we need more people is the proposed solution.
+
+It might not be the actual problem, but it could be the right call.
+
+But you don't know yet.
+
+This discipline is not about proving that your instinct is wrong, but it is about testing it properly.
+
+How do we test my original idea?
+
+And that's where AI or IA becomes very, very valuable.
+
+The first step is think before you prompt.
+
+Before you interact with AI, write your own.
+
+Don't just ask the question.
+
+Ask the question and then write your what you would do, what you think you should do before starting talking to Adrian.
+
+Write the problem facts you know, your assumptions, your problem recommendation and what you are uncertain about.
+
+This preserves your independent view before AI frames the problem for you on the headcount question.
+
+Write down before asking AI anything what you believe is causing the exit to fall behind and why.
+
+Next step is expand Most decisions are now good.
+
+Before the analysis begins, you have something in mind and you start driving AI to tell you what you want to hear.
+
+And that's extremely dangerous, especially in important decisions.
+
+Experience helps us recognize familiar partners, but it also keep us from seeing outside.
+
+We are all biased by our own experience, by our own thoughts, by our own environment.
+
+So let's use AI to expand our knowledge on the headcount example, use AI to test whether the real issues capacity.
+
+Is it ownership?
+
+Capability, Governance, Prioritization?
+
+Is it a weak operating model?
+
+Might not just be that, we just need more people.
+
+AI shouldn't pick the final framing.
+
+AI should not decide what you're going towards for you.
+
+You need to be part of the process.
+
+But AI can stop you from treating the first interpretation as the only one you have.
+
+The next step is challenge.
+
+You want to build the strongest case, but also against.
+
+Build the strongest case for.
+
+Let's start there.
+
+Once you prepare a direction, don't ask AI only to strengthen it.
+
+Ask it to break it.
+
+Ask it what could go wrong.
+
+Why not help me demonstrate this or justify that is why would others.
+
+What would my boss or reality tell me when I implement this solution?
+
+Ask AI to strengthen a case and.
+
+Ask AI to strengthen the case.
+
+That's just the basic, but that doesn't mean that the case is sound.
+
+A model that only improves your execution is an assistant.
+
+A model that you use to attack the premise becomes a thought partner.
+
+And you want more than an assistant.
+
+You really want someone that is faster, has more knowledge, has more resources, intellectual, informational, etc.
+
+Than you.
+
+That's a real compliment.
+
+That's a thought partner.
+
+On the headcount example, have AI built the strongest case both for and against adding people.
+
+Then after that question, it identifies which assumptions and evidence drive the difference.
+
+The point is not to confirm your instinct or automatically reject is tested.
+
+Give AI the decision, the evidence, the assumptions, and have it respond as a skeptical cfo, a customer, competitor, your boss.
+
+Have AI give you all the perspectives, all the possible thinking from the people in the room.
+
+Ask which assumption is carrying too much weight?
+
+Did I drive this answer, or is this the real strong position?
+
+What could prevent the expected benefit from materializing?
+
+What evidence would tell us not to proceed?
+
+What would require a complete rethink?
+
+What risk are we transferring to others rather than eliminating?
+
+Are we postponing?
+
+Ask all that and you will get a very, very good perspective from many standpoints.
+
+So this is productive friction before reality shows up.
+
+Reality always happens and it will either surprise you or confirm your thoughts.
+
+You want to be ahead of the curve and AI can help you do that.
+
+The next one is verify.
+
+Very important.
+
+The standard rises with the consequence for material decisions.
+
+Find the original source, confirm it, supports the claim, and don't let a confident response prevent you from verifying it.
+
+If you attended my previous presentation a few weeks back, we talked about Visa, we talked about bias and how the confidence of an AI system can really drive you in the wrong direction.
+
+In this case, get the answer, but verify.
+
+Make sure that the sources are correct, that it's not something just made up on the headcount.
+
+Example, if either case relies on a benchmark or industry comparison, check this source before trusting.
+
+Go to the web, copy the link that the AI provides, search Google search and find it.
+
+Something that I'm starting to do is even making LLMs complete.
+
+I use ChatGPT and I use Cloth.
+
+Sometimes I take the information that ChatGPT gave me, put it in Cloud, that sometimes Cloud says this is fantastic, this is great.
+
+Sometimes it corrects the other LLM and saves me from an embarrassment and this has happened to me.
+
+So don't blindly cross the rlm because they also make mistakes.
+
+And sometimes those mistakes are driven by us because we drop one position to the other.
+
+The last one is own.
+
+This is your decision.
+
+You're getting assistance.
+
+You are not delegating accountability, you're not.
+
+Your boss won't come and ask Cloud or child or copilot, why?
+
+Why did you decide that?
+
+Why did you recommend this?
+
+Make sure that you understand that.
+
+Be able to explain what was decided, what evidence matter, what remains uncertain, which risks were accepted and what would trigger reconsideration.
+
+And these things, you don't need to imagine those.
+
+You can still ask your LLM for help to support your decision.
+
+You can document it well, you can question it, you can challenge it.
+
+You will have a very strong case in any case, especially those that are very important, relevant and have an impact in your work or in your life.
+
+Do not adopt a decision that you can write, explain or defend.
+
+So there are three ways that this fails, that your interaction with AI fails.
+
+So if you skip this discipline that I just showed you, there are three possible failure modes.
+
+One is false competence.
+
+The output looks senior, you understand it.
+
+Your understanding may not be the reason to test this.
+
+Could you explain it?
+
+Could you define the assumptions and reveal the logic without AI?
+
+Do this.
+
+Once you get the answer, just take a pad to paper and start explaining it and writing about it.
+
+Can you explain it?
+
+Can you remember what you are about to say?
+
+Can you defend it.
+
+So AI answers the version of reality that is in your prompt.
+
+Be careful with your prompt.
+
+You may be telling AI how to answer and how to reinforce your own biases and ideas.
+
+The answer may feel independent, even if the framing was completely yours.
+
+The other one, the third one, is delegated judgment.
+
+This happens through small you accept one initial estimate, you trust one summary, his trip verification.
+
+You adopt a recommendation that you can fully explain.
+
+And this is a chain.
+
+The longer the conversation, the most risk you're taking.
+
+Because if there are mistakes along the way, you can completely deviate the final answer and drive the final answer.
+
+The five step model exists to catch bees seeing issues.
+
+These race before they cost you.
+
+So now let's go back to what you wrote down.
+
+What was your challenge?
+
+The problem you were trying to solve?
+
+And let's go back to these steps and think through it.
+
+And tell me right in the what is this step helps you the most?
+
+What is the step that is more relevant and important in your process?
+
+Which of the five steps would most contribute to a better decision?
+
+Let me go back a few steps.
+
+Think, expand, challenge, verify and own.
+
+Are you skipping any of these?
+
+Many of you said you were using AI as a thought partner.
+
+Were you using it like this?
+
+Do you believe this is valid and valuable?
+
+Sorry, I didn't show this slide.
+
+This is the slide.
+
+So the end.
+
+The machine is the instrument, but you are the musician.
+
+Without you, this would not work.
+
+And you are responsible and accountable for using it to your own benefit, not to confirm your own biases.
+
+AI brings knowledge, speed and breadth.
+
+But during the question, the context, the judgment and the accountability.
+
+The people who gain the most from AI will not be those who trusted the most.
+
+They will be those who use it to expand and challenge their thinking while remaining responsible for their own decisions.
+
+The machine is.
+
+This is the AI leadership discipline.
+
+Think.
+
+Form your own position before AI frames the problem.
+
+Expand.
+
+Find options.
+
+Find options.
+
+Your your experience alone may not reveal those options.
+
+Challenge.
+
+Build the strongest case for AI for the answer and alright.
+
+Raise the standard according to the consequence.
+
+Higher the bigger the consequence.
+
+The bigger, the higher the standard, the higher the discipline.
+
+The most important to follow these steps, you don't delegate what you cannot explain or defend.
+
+AI did it will never be an excuse.
+
+You should know.
+
+Now we're ready for Q A.
+
+And I. I haven't checked the question, but let's get there.
+
+All right.
+
+Thank you so much, Will.
+
+So as we're open for the Q A, I would like to request participants drop your questions right away in the chat box so we can take your questions.
+
+And I also wanted to inform you all that I do have some great announcement.
+
+Those who have joined us for the first time, amazing announcement that I'll be having and I believe many of you already aware about the scholarship program that I have been announcing.
+
+This is two days, so stay connected till the end and drop your questions right away in the chat box so we can take it.
+
+So meanwhile, we get a question.
+
+Will you mind if I share my screen, please?
+
+Okay, perfect.
+
+So she is Muslim.
+
+All right.
+
+Please give me thumbs up if you are able to see my slide.
+
+Is it visible?
+
+Okay, great.
+
+So thank you again.
+
+Well, for insightful session.
+
+On behalf of GSTC and our global audience would like to sincerely thank you for sharing your experience, practical insights and your perspective with us today.
+
+So your session has shown us that AI is far more than a productivity tool.
+
+It can become a trusted thought partner that enhances our creativity, decision making and problem solving while keeping human expertise at the center.
+
+So, if you have enjoyed today's session, let's take a moment to show our appreciation.
+
+Please drop a thank you bill in the chat box.
+
+Come on everyone.
+
+I want to see chats coming in.
+
+Okay.
+
+All right.
+
+All right.
+
+Yeah.
+
+It's wonderful to see all appreciation coming in right now.
+
+Thank you everyone for your enthusiastic participation and thank you once again for delivering such a valuable session and your participant.
+
+If you have any question, please make sure you're dropping the questions in the chat box.
+
+Now I want to talk about the slide that you can see right now on my screen.
+
+So, throughout the session, we have explored how AI is changing the way we work, think and make decisions.
+
+While these advantages create exciting new opportunities, we also recognize that AI is reshaping the workforce and creating challenges for many professionals.
+
+That's why we're proud to introduce the GSDC promise.
+
+If someone has genuinely been impacted by AI driven restructuring and has lost their job due to this transformation, we don't want that to be the end of your journey.
+
+We want it to be the beginning of your new one.
+
+So through this initiative, selected applicants can receive a hundred percent scholarship covering their complete GSDC learning journey, including the certification programs, study materials, practice exam, expert mentorship, which is one on one SME and lifetime access to the learning resources.
+
+So as this is a special initiative with limited scholarship sheet, every application goes through a simple validation process to ensure this opportunity reached to the right professionals who genuinely needs it.
+
+Right?
+
+So if you believe you are eligible or know someone who has been affected by AI driven restructuring, please reach out to Aditi at the rate gstconsil.org or directly.
+
+You can write to me at my email address prithamcil.org and we are happy to take it forward.
+
+As I mentioned that we'll be having a simple validation process and will be definitely get back to you with this scholarship whoever is eligible for this.
+
+Yeah.
+
+So also please have a look in the chat box.
+
+I've shared the details so you can simply go through it and have already shared the email addresses along.
+
+Worth it.
+
+So before I announce the amazing rewards that we'll be unlocking today, exclusive rewards.
+
+Before that, I want to quickly launch our second poll.
+
+Just give me a minute and please give me thumbs up if you are able to see my second poll.
+
+It's still in the process.
+
+All right, so I want every each of you to please participate in this poll.
+
+Here we go.
+
+I hope you all can see my poll.
+
+So this is about how do you plan to continue building these skills?
+
+Whatever you have learned so far, what is your next plan with this your learning journey?
+
+So let us know.
+
+The options are I'll continue learning through free online resources or many of you are looking for experiment and apply AI in your you'll continue attending expertly learning sessions like this or you will earn the GSTC Certified Authentic AI Professional certification to build practical recognized expertise.
+
+Of course I can see the higher percentage that we are getting for continue attending expertly learning sessions.
+
